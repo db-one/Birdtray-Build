@@ -6,7 +6,7 @@
 - 上游项目（源码）： https://github.com/gyunaev/birdtray
 - 本仓库职责：在 Actions runner 上拉取 upstream 源码，应用可选覆盖（overrides/），运行 CMake 构建并收集产物。
 - CI 触发：
-  - 定时：每天北京时间早上 8:00（cron 0 0 * * *）自动检测上游版本，有新版本才编译
+  - 定时：每周一北京时间早上 8:00（cron 0 0 * * 1）自动检测上游版本，有新版本才编译
   - 手动：workflow_dispatch（支持参数 upstream_ref、upstream_repo、debug、force_build）
 
 主要特性

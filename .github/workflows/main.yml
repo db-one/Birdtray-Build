@@ -2,8 +2,8 @@ name: 构建 Birdtray（上游源码）
 
 on:
   schedule:
-    # UTC 0:00 = 北京时间每天早上 8:00，自动检测上游是否有新版本
-    - cron: '0 0 * * *'
+    # UTC 0:00 = 北京时间每周一早上 8:00，自动检测上游是否有新版本
+    - cron: '0 0 * * 1'
   workflow_dispatch:
     inputs:
       upstream_ref:
